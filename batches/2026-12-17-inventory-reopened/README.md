@@ -6,3 +6,4 @@ Public index: issue key and workflow action only.
 |---|---|---|
 | KAFUI-812 | Retest failed; returned for follow-up | In Review → To Do |
 | KAFUI-791 | Frontend retest failed; returned for follow-up | To Do (unchanged) |
+| KAFUI-799 | Frontend retest failed; returned for follow-up | To Do (unchanged) |
